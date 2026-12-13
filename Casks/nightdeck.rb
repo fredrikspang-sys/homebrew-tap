@@ -1,6 +1,6 @@
 cask "nightdeck" do
-  version "1.1.0"
-  sha256 "934cb6e43031e531cdc475a380c28c4be8556459690e42a0ad2784d8fe464b79"
+  version "1.2.0"
+  sha256 "fbb490c9f032a8c7de48aff0ad865f09056510fbd745e72c6d834084f532f72b"
 
   url "https://github.com/fredrikspang-sys/nightdeck/releases/download/v#{version}/Nightdeck-#{version}-macOS.zip"
   name "Nightdeck"
